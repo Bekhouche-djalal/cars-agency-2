@@ -1,0 +1,331 @@
+@import url("https://fonts.googleapis.com/css2?family=Irish+Grover&display=swap");
+
+* {
+    font-family: "irish Grover", system-ui;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-transform: capitalize;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-padding-top: 7rem;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+}
+
+.red-text {
+    color: #9f0505;
+}
+
+/* ========== BOOKING PAGE STYLES ========== */
+
+.booking-page-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+    padding: 7rem 2rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.booking-form-wrapper {
+    background: linear-gradient(135deg, rgba(159, 5, 5, 0.1) 0%, rgba(159, 5, 5, 0.05) 100%);
+    border: 1px solid rgba(159, 5, 5, 0.3);
+    border-radius: 20px;
+    padding: 3rem;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 20px 60px rgba(159, 5, 5, 0.2);
+}
+
+.booking-form-wrapper h1 {
+    text-align: center;
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.booking-form-wrapper h1 .red-text {
+    color: #9f0505;
+}
+
+.car-info {
+    background: rgba(159, 5, 5, 0.2);
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    border-left: 4px solid #9f0505;
+}
+
+.car-info p {
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0.5rem 0;
+    font-size: 1.1rem;
+}
+
+.car-info strong {
+    color: #9f0505;
+    font-weight: 700;
+}
+
+.success-message-box {
+    background: rgba(40, 167, 69, 0.15);
+    border: 2px solid #28a745;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-left: 4px solid #28a745;
+}
+
+.success-message-box p {
+    color: #51cf66;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 0.9rem 1rem;
+    background: rgba(159, 5, 5, 0.1);
+    border: 1px solid rgba(159, 5, 5, 0.3);
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    background: rgba(159, 5, 5, 0.15);
+    border-color: #9f0505;
+    box-shadow: 0 0 15px rgba(159, 5, 5, 0.3);
+}
+
+.form-group .input-error {
+    border-color: #dc3545 !important;
+    background: rgba(220, 53, 69, 0.1) !important;
+}
+
+.form-group .input-error:focus {
+    box-shadow: 0 0 15px rgba(220, 53, 69, 0.3) !important;
+}
+
+.form-group .error-text {
+    color: #ff6b6b;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-top: 0.3rem;
+    display: block;
+}
+
+.form-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.btn-confirm {
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #9f0505, #d60707);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-confirm:hover {
+    background: linear-gradient(135deg, #7a0404, #b60606);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(159, 5, 5, 0.4);
+}
+
+.btn-back {
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border: 2px solid rgba(159, 5, 5, 0.5);
+    border-radius: 8px;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.9);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-back:hover {
+    border-color: #9f0505;
+    color: #9f0505;
+    box-shadow: 0 0 20px rgba(159, 5, 5, 0.3);
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+@media (max-width: 768px) {
+    .booking-page-container {
+        padding: 5rem 1rem 2rem;
+    }
+
+    .booking-form-wrapper {
+        padding: 2rem;
+    }
+
+    .booking-form-wrapper h1 {
+        font-size: 2rem;
+    }
+
+    .form-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .car-info p {
+        font-size: 1rem;
+    }
+
+    .btn-confirm,
+    .btn-back {
+        padding: 0.9rem 1.5rem;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .booking-page-container {
+        padding: 4rem 1rem 2rem;
+    }
+
+    .booking-form-wrapper {
+        padding: 1.5rem;
+        max-width: 100%;
+    }
+
+    .booking-form-wrapper h1 {
+        font-size: 1.8rem;
+    }
+
+    .car-info {
+        padding: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .car-info p {
+        font-size: 0.95rem;
+    }
+
+    .booking-form {
+        gap: 1rem;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 0.8rem 0.9rem;
+        font-size: 0.95rem;
+    }
+
+    .form-group label {
+        font-size: 0.95rem;
+    }
+
+    .btn-confirm,
+    .btn-back {
+        padding: 0.8rem 1.2rem;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 450px) {
+    .booking-page-container {
+        padding: 3.5rem 0.8rem 1.5rem;
+    }
+
+    .booking-form-wrapper {
+        padding: 1.2rem;
+        border-radius: 15px;
+    }
+
+    .booking-form-wrapper h1 {
+        font-size: 1.5rem;
+        margin-bottom: 0.3rem;
+    }
+
+    .car-info {
+        padding: 0.8rem;
+        margin-bottom: 1rem;
+        border-radius: 8px;
+    }
+
+    .car-info p {
+        font-size: 0.9rem;
+        margin: 0.3rem 0;
+    }
+
+    .form-group {
+        gap: 0.3rem;
+    }
+
+    .form-group label {
+        font-size: 0.9rem;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 0.7rem 0.8rem;
+        font-size: 0.9rem;
+        border-radius: 6px;
+    }
+
+    .form-actions {
+        gap: 0.8rem;
+        margin-top: 1.5rem;
+    }
+
+    .btn-confirm,
+    .btn-back {
+        padding: 0.7rem 1rem;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+    }
+}
